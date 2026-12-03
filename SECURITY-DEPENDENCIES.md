@@ -1,6 +1,6 @@
 # Dependency and compiler security
 
-Next and its ESLint configuration use 16.4.3. The tested package-manager pin is PNPM 10.34.7. Frozen installation used a private store with copy imports, current public CA replacement, no lifecycle scripts, and the retained one-day publication-age policy. No global package-manager policy or shared cache was changed. The unused Alchemy SDK dependency is removed; the existing Alchemy RPC settings and Viem wallet flows remain.
+Next and its ESLint configuration use 16.4.5. The tested package-manager pin is PNPM 10.34.7. Frozen installation used a private store with copy imports, current public CA replacement, no lifecycle scripts, and the retained one-day publication-age policy. No global package-manager policy or shared cache was changed. The unused Alchemy SDK dependency is removed; the existing Alchemy RPC settings and Viem wallet flows remain.
 
 Hardhat and its Viem toolbox/verification plugins use compatible fixed releases. Solidity is pinned to 0.8.38, explicitly preserving Osaka, the legacy pipeline (`viaIR=false`), and optimizer 200. The official known security-bug index lists no entries for 0.8.38 as of this review; this is not a general compiler-correctness guarantee or an assessment of deployed contracts.
 
